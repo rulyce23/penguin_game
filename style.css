@@ -1,0 +1,105 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #e0f7fa;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+.menu {
+    margin-top: 80px;
+    text-align: center;
+}
+.menu button {
+    display: block;
+    margin: 20px auto;
+    padding: 15px 40px;
+    font-size: 1.2em;
+    border: none;
+    border-radius: 8px;
+    background: #039be5;
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.menu button:hover {
+    background: #0277bd;
+}
+.hidden {
+    display: none !important;
+}
+#game-container {
+    width: 800px;
+    height: 480px;
+    background: #b3e5fc;
+    margin: 40px auto;
+    border: 3px solid #0288d1;
+    border-radius: 12px;
+    position: relative;
+    overflow: hidden;
+}
+.loader {
+    border: 8px solid #f3f3f3;
+    border-top: 8px solid #039be5;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    animation: spin 1s linear infinite;
+    margin: 40px auto;
+}
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+.modal {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+.modal-content {
+    background: #fff;
+    padding: 30px 40px;
+    border-radius: 10px;
+    min-width: 320px;
+    position: relative;
+    text-align: center;
+}
+.close {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    font-size: 2em;
+    color: #888;
+    cursor: pointer;
+}
+#highscore-list {
+    text-align: left;
+    margin: 0 auto;
+    max-width: 300px;
+}
+#player-name {
+    padding: 10px;
+    font-size: 1em;
+    margin: 15px 0;
+    width: 80%;
+    border-radius: 6px;
+    border: 1px solid #bdbdbd;
+}
+#save-score-btn {
+    padding: 10px 30px;
+    font-size: 1em;
+    background: #039be5;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+#save-score-btn:hover {
+    background: #0277bd;
+} 

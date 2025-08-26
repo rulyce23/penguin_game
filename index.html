@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penguin Adventure Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="main-menu" class="menu">
+        <h1>Penguin Adventure</h1>
+        <button id="play-btn">Play Game</button>
+        <button id="instructions-btn">Instructions</button>
+        <button id="highscore-btn">High Score</button>
+    </div>
+    <div id="loading-screen" class="hidden">
+        <h2>Loading Penguin Scene...</h2>
+        <div class="loader"></div>
+    </div>
+    <div id="game-container" class="hidden"></div>
+    <div id="instructions-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close" id="close-instructions">&times;</span>
+            <h2>Instructions</h2>
+            <p>Use arrow keys to move and jump. Avoid enemies and reach the end of each level. You have 5 lives. Good luck!</p>
+        </div>
+    </div>
+    <div id="highscore-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close" id="close-highscore">&times;</span>
+            <h2>High Scores</h2>
+            <ol id="highscore-list"></ol>
+            <button id="reset-highscores-btn" style="display:none; margin-top:16px;">Reset High Scores</button>
+            <a id="download-csv-link" style="display:none;"></a>
+        </div>
+    </div>
+    <div id="gameover-modal" class="modal hidden">
+        <div class="modal-content">
+            <h2>Game Over!</h2>
+            <p>Your Score: <span id="final-score"></span></p>
+            <input type="text" id="player-name" placeholder="Enter your name">
+            <button id="save-score-btn">Save Score</button>
+        </div>
+    </div>
+    <script src="main.js"></script>
+    <script src="game.js"></script>
+</body>
+</html> 
